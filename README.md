@@ -16,8 +16,8 @@ Just want to poke around first? **Load sample data** fills everything with made-
 ## What you get
 
 - Totals for clones, unique cloners, views and unique visitors
-- Daily charts you can flip between area, line, columns, columns + trend, step, lollipop, cumulative, daily change, ranked days, calendar heatmap, histogram and radial bars
-- Referrers and popular content as bars, unique share, views vs unique, donut or treemap
+- Daily charts you can flip between area, smooth area, line, columns, columns + trend, step, lollipop, bubbles, cumulative, daily change, vs average, by weekday, ranked days, day share donut, treemap of days, calendar heatmap, histogram and radial bars
+- Referrers and popular content as bars, unique share, lollipop, dumbbell, butterfly, funnel, views vs unique, donut, rose, waffle or treemap. Every ranked chart uses the same label column width, so bars line up across panels
 - Linear or log scale, a few background themes and color palettes
 - A table view for every chart if you want the raw numbers
 - JPG export, either GitHub-style (`stats_1.jpg`, `stats_2.jpg`, `stats_3.jpg`) or exactly as shown on screen, at 1x, 2x or 3x
